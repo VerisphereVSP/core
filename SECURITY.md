@@ -82,11 +82,68 @@ VSPToken is a UUPS proxy (`_authorizeUpgrade` gated by `authority.owner()`); Aut
 
 ## Rewards
 
-We do not currently run a paid bug bounty; the project is pre-revenue and we'd
-rather promise nothing than promise what we can't pay. What we do offer:
-public credit in the advisory and this repository (or anonymity, your choice),
-and a direct line to the maintainers. If a report prevents material loss, we
-will discuss a discretionary reward case by case.
+Verisphere pays security rewards in VSP from a fixed quarterly budget plus a
+share of protocol fees, so the budget grows with use of the product.
+
+**The pool**
+
+- Each calendar quarter the reward pool accrues **1,500 VSP** from the
+  Verisphere treasury, **plus 10% of the relay fees collected on chain** in
+  that quarter, as shown by the `FeeCollected` events of the FeeCollector
+  contract (`0x7bdD96Bd5125e4B105c2B05BF3a149E9AFc8AAaD` on Avalanche
+  C-Chain). Anyone can check the fee figure from those events.
+- The first quarter is the fourth quarter of 2026 (fees counted from
+  1 October 2026).
+- Total accrual is limited to **20,000 VSP per calendar year**.
+- Unspent balance carries forward, including across years, up to a ceiling of
+  **12,000 VSP**. At the ceiling, accrual pauses until a payout is made.
+- This pool is the only source of rewards. A reward is never owed beyond the
+  pool balance.
+
+**Rewards and settlement**
+
+- We assign each valid report a severity and explain it to the reporter.
+  Low, Medium and High reports earn **100 VSP per point**: Low 1 point,
+  Medium 3, High 5.
+- A **Critical** report (loss of staked or escrowed funds, or unbacked
+  minting, by an outside party) is rewarded case by case according to the
+  funds at risk, from **1,000 VSP up to 12,000 VSP**.
+- The pool is settled once per calendar quarter (31 March, 30 June,
+  30 September, 31 December). Rewards are paid in the order the reports were
+  received, as far as the pool balance goes.
+- A reward the pool cannot cover stays in the queue and is paid at later
+  settlements as fees accrue. It is paid only from the pool.
+- Payment is in VSP on Avalanche C-Chain, to an address the reporter sends
+  from the email account used for the report, within 14 days of settlement.
+- The first settlement is 31 December 2026, for the fourth quarter of 2026.
+
+**Eligibility**
+
+- The first reporter of an issue is rewarded. Later independent reporters of
+  the same issue are credited but not paid.
+- One reward per root cause, however many code paths it reaches.
+- Not eligible: anything listed under "Known and accepted" or "Out of scope";
+  issues in code that is switched off in production; reports without a way to
+  reproduce; reports that broke the safe-harbour terms above.
+- A report joins the queue once its fix is deployed, or 90 days after
+  confirmation if we have chosen not to fix. Its place in the queue is set by
+  the date it was received.
+- Valid reports received before this policy was published (14 December 2026)
+  are in the queue from the first settlement, whether or not their fix has
+  shipped.
+- Until a fix is deployed, the ledger shows a report by reference and
+  severity only.
+
+**Ledger**
+
+Fees counted, accruals, the queue and payouts are published in
+[`SECURITY-LEDGER.md`](SECURITY-LEDGER.md), with the transaction hash of each
+payment.
+
+Rewards are discretionary. Nothing here creates a contractual right to
+payment, and we may change this policy for future reports by updating this
+file. Public credit in the advisory and this repository (or anonymity, your
+choice) is offered for every valid report regardless of the pool.
 
 ## Disclosure history
 
