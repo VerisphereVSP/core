@@ -88,6 +88,9 @@ These terms apply to reports received from 17 December 2026. Earlier reports
 are paid under the terms in force when they were received (see "Earlier
 reports" below).
 
+These terms may change. A change never applies to a report already received:
+a report is paid under the terms published on the day it arrived.
+
 **The pool**
 
 - Each calendar quarter the reward pool accrues **500 VSP** from the
@@ -118,10 +121,14 @@ reports" below).
   funds at risk, from **1,000 VSP up to the balance of the pool** at that
   settlement.
 - The pool is settled once per calendar quarter (31 March, 30 June,
-  30 September, 31 December). Rewards are paid in the order the reports were
-  received, as far as the pool balance goes.
-- A reward the pool or a yearly limit cannot cover stays in the queue and is
-  paid at later settlements. It is paid only from the pool.
+  30 September, 31 December). A settlement covers every report that became
+  payable in that quarter (see "Eligibility").
+- The funds for a settlement are the pool balance plus an advance of **half
+  of the next quarter's fixed accrual (250 VSP)**, within the yearly limits.
+  The advance is deducted from the next quarter's accrual.
+- If the rewards in a settlement come to more than those funds, every reward
+  in it is **reduced in the same proportion**. The reduced amount is the
+  whole reward: nothing is carried to a later settlement.
 - Payment is in VSP on Avalanche C-Chain, to an address the reporter sends
   from the email account used for the report, within 14 days of settlement.
 - The first settlement on these terms is 31 March 2027.
@@ -137,9 +144,9 @@ reports" below).
 - Not eligible: anything listed under "Known and accepted" or "Out of scope";
   issues in code that is switched off in production; reports without a way to
   reproduce; reports that broke the safe-harbour terms above.
-- A report joins the queue once its fix is deployed, or 90 days after
-  confirmation if we have chosen not to fix. Its place in the queue is set by
-  the date it was received.
+- A report becomes payable in the quarter its fix is deployed, or the quarter
+  in which 90 days have passed since confirmation if we have chosen not to
+  fix.
 - Until a fix is deployed, the ledger shows a report by reference and
   severity only.
 
