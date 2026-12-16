@@ -9,7 +9,11 @@ Policy: see "Rewards" in [`SECURITY.md`](SECURITY.md). Relay fees are the
   2026, until they are paid in full.
 - Later reports: 500 VSP per quarter plus 25% of relay fees, from the first
   quarter of 2027; accrual limited to 5,000 VSP per calendar year, payouts to
-  5,000 VSP or US$1,000 per calendar year; ceiling 5,000 VSP.
+  5,000 VSP or US$1,000 per calendar year; ceiling 5,000 VSP. Each
+  settlement pays the reports that became payable in that quarter, from the
+  pool balance plus 250 VSP advanced from the next quarter; if that is not
+  enough, each reward is reduced in the same proportion and nothing is
+  carried forward.
 
 Settled quarterly.
 
