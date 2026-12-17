@@ -84,9 +84,9 @@ VSPToken is a UUPS proxy (`_authorizeUpgrade` gated by `authority.owner()`); Aut
 
 Verisphere pays security rewards in VSP from a small fixed quarterly budget
 plus a share of protocol fees, so the budget grows with use of the product.
-These terms apply to reports received from 17 December 2026. Earlier reports
-are paid under the terms in force when they were received (see "Earlier
-reports" below).
+These terms apply to reports received from 17 December 2026 (UTC). Earlier
+reports are paid under the terms in force when they were received (see
+"Earlier reports" below).
 
 These terms may change. A change never applies to a report already received:
 a report is paid under the terms published on the day it arrived.
@@ -152,8 +152,8 @@ a report is paid under the terms published on the day it arrived.
 
 **Earlier reports**
 
-Reports received on or before 16 December 2026 keep the terms published on
-14 December 2026. For them a separate balance accrues 1,500 VSP per quarter
+Reports received on or before 16 December 2026 (UTC) keep the terms published
+on 14 December 2026. For them a separate balance accrues 1,500 VSP per quarter
 plus 10% of that quarter's relay fees, from the fourth quarter of 2026 (fees
 counted from 1 October 2026), until they are paid in full; their first
 settlement is 31 December 2026, and they are in the queue from that
