@@ -72,9 +72,14 @@ reporter's request.
 | 2026-12-16 | R-2026-24 | Rachman | not yet disclosed | Low-Medium | 200 | | | |
 | 2026-12-16 | R-2026-25 | Rachman | not yet disclosed | Low | 100 | | | |
 | 2026-12-16 | R-2026-26 | Rachman | not yet disclosed | Low | 100 | | | |
-| 2026-12-17 | R-2026-18 | name to be confirmed | not yet disclosed | High | 500 | | | |
+| 2026-12-17 | R-2026-18 | Utkarsh ([hackerrexx](https://github.com/hackerrexx)) | not yet disclosed | High | 500 | | | |
+| 2026-12-17 | R-2026-27 | Utkarsh ([hackerrexx](https://github.com/hackerrexx)) | not yet disclosed | Medium | 300 | | | |
+| 2026-12-18 | R-2026-28 | Ibnu ([ibnu76](https://github.com/ibnu76)) | not yet disclosed | Medium | 300 | | | |
+| 2026-12-18 | R-2026-29 | Ibnu ([ibnu76](https://github.com/ibnu76)) | not yet disclosed | Low-Medium | 200 | | | |
+| 2026-12-18 | R-2026-30 | Ibnu ([ibnu76](https://github.com/ibnu76)) | not yet disclosed | Low | 100 | | | |
+| 2026-12-22 | R-2026-31 | [cezo484](https://github.com/cezo484) | not yet disclosed | Low-Medium | 200 | | | |
 
-Total before any reduction: 1,400 VSP.
+Total before any reduction: 2,500 VSP.
 
 ## Credited, not rewarded
 
@@ -88,6 +93,11 @@ reporter was first to send.
 | 2026-12-16 | C-2026-03 | Rachman | not yet disclosed | internal review, 2026-12-13 |
 | 2026-12-16 | C-2026-04 | Rachman | not yet disclosed | internal review, 2026-12-13 |
 | 2026-12-16 | C-2026-05 | Rachman | not yet disclosed | R-2026-11 |
+| 2026-12-17 | C-2026-06 | Utkarsh ([hackerrexx](https://github.com/hackerrexx)) | not yet disclosed | earlier report, 2026-12-13 |
+| 2026-12-19 | C-2026-07 | Emily | not yet disclosed | earlier report, 2026-11-11 |
+| 2026-12-20 | C-2026-08 | name to be confirmed | not yet disclosed | R-2026-27 |
+| 2026-12-20 | C-2026-09 | lucerion | not yet disclosed | earlier report, 2026-11-11 |
+| 2026-12-22 | C-2026-10 | [cezo484](https://github.com/cezo484) | not yet disclosed | earlier report, 2026-12-16 |
 
 ## Payments outside the pool
 
