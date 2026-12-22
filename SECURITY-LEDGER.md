@@ -98,10 +98,3 @@ reporter was first to send.
 | 2026-12-20 | C-2026-08 | name to be confirmed | not yet disclosed | R-2026-27 |
 | 2026-12-20 | C-2026-09 | lucerion | not yet disclosed | earlier report, 2026-11-11 |
 | 2026-12-22 | C-2026-10 | [cezo484](https://github.com/cezo484) | not yet disclosed | earlier report, 2026-12-16 |
-
-## Payments outside the pool
-
-Rewards paid outside this policy are recorded here once sent.
-
-| Date | Reporter | Amount | For | Payment tx |
-|---|---|---|---|---|
