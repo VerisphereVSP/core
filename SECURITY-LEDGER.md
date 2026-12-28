@@ -78,13 +78,27 @@ reporter's request.
 | 2026-12-18 | R-2026-29 | Ibnu ([ibnu76](https://github.com/ibnu76)) | not yet disclosed | Low-Medium | 200 | | | |
 | 2026-12-18 | R-2026-30 | Ibnu ([ibnu76](https://github.com/ibnu76)) | not yet disclosed | Low | 100 | | | |
 | 2026-12-22 | R-2026-31 | [cezo484](https://github.com/cezo484) | not yet disclosed | Low-Medium | 200 | | | |
+| 2026-12-22 | R-2026-32 | Andra | not yet disclosed | Low-Medium | 200 | | | |
+| 2026-12-22 | R-2026-33 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-23 | R-2026-34 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-23 | R-2026-35 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-23 | R-2026-36 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-23 | R-2026-37 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-25 | R-2026-38 | [maulanadityaa](https://github.com/maulanadityaa) | not yet disclosed | Medium | 300 | | | |
+| 2026-12-25 | R-2026-39 | [maulanadityaa](https://github.com/maulanadityaa) | not yet disclosed | Low | 100 | | | |
+| 2026-12-25 | R-2026-40 | [cezo484](https://github.com/cezo484) | not yet disclosed | Low | 100 | | | |
+| 2026-12-25 | R-2026-41 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-25 | R-2026-42 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-25 | R-2026-43 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-25 | R-2026-44 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-27 | R-2026-45 | [cezo484](https://github.com/cezo484) | not yet disclosed | Low | 100 | | | |
 
-Total before any reduction: 2,500 VSP.
+Total before any reduction: 4,200 VSP.
 
 ## Credited, not rewarded
 
-Valid reports of issues we had already found ourselves, or that an earlier
-reporter was first to send.
+Valid reports of issues we had already found ourselves, that an earlier
+reporter was first to send, or that are not vulnerabilities.
 
 | Received | Ref | Reporter | Summary | Already recorded |
 |---|---|---|---|---|
@@ -98,3 +112,9 @@ reporter was first to send.
 | 2026-12-20 | C-2026-08 | name to be confirmed | not yet disclosed | R-2026-27 |
 | 2026-12-20 | C-2026-09 | lucerion | not yet disclosed | earlier report, 2026-11-11 |
 | 2026-12-22 | C-2026-10 | [cezo484](https://github.com/cezo484) | not yet disclosed | earlier report, 2026-12-16 |
+| 2026-12-22 | C-2026-11 | Andra | not yet disclosed | earlier report, 2026-12-16 |
+| 2026-12-22 | C-2026-12 | Andra | not yet disclosed | earlier report, 2026-12-14 |
+| 2026-12-23 | C-2026-13 | Andra | not yet disclosed | not a vulnerability: published policy text |
+| 2026-12-25 | C-2026-14 | Andra | not yet disclosed | R-2026-36 |
+| 2026-12-25 | C-2026-15 | Andra | not yet disclosed | not a vulnerability: by design |
+| 2026-12-25 | C-2026-16 | Andra | not yet disclosed | not a vulnerability: hardening |
