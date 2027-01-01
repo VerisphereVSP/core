@@ -91,9 +91,21 @@ reporter's request.
 | 2026-12-25 | R-2026-42 | Andra | not yet disclosed | Low | 100 | | | |
 | 2026-12-25 | R-2026-43 | Andra | not yet disclosed | Low | 100 | | | |
 | 2026-12-25 | R-2026-44 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-25 | R-2026-53 | Andra | not yet disclosed | Low | 100 | | | |
 | 2026-12-27 | R-2026-45 | [cezo484](https://github.com/cezo484) | not yet disclosed | Low | 100 | | | |
+| 2026-12-29 | R-2026-46 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-29 | R-2026-47 | Andra | not yet disclosed | Low-Medium | 200 | | | |
+| 2026-12-29 | R-2026-48 | Andra | not yet disclosed | Low | 100 | | | |
+| 2026-12-30 | R-2026-49 | Ibnu ([ibnu76](https://github.com/ibnu76)) | not yet disclosed | Medium | 300 | | | |
+| 2026-12-30 | R-2026-50 | Ibnu ([ibnu76](https://github.com/ibnu76)) | not yet disclosed | Low | 100 | | | |
+| 2026-12-30 | R-2026-51 | Ibnu ([ibnu76](https://github.com/ibnu76)) | not yet disclosed | Low | 100 | | | |
+| 2026-12-31 | R-2026-52 | Vasto | not yet disclosed | Low | 100 | | | |
+| 2027-01-01 | R-2027-01 | Vasto | not yet disclosed | Low | 100 | | | |
+| 2027-01-01 | R-2027-02 | Vasto | not yet disclosed | Low | 100 | | | |
+| 2027-01-01 | R-2027-03 | Vasto | not yet disclosed | Low | 100 | | | |
+| 2027-01-01 | R-2027-04 | Ibnu ([ibnu76](https://github.com/ibnu76)) | not yet disclosed | Low | 100 | | | |
 
-Total before any reduction: 4,200 VSP.
+Total before any reduction: 5,700 VSP.
 
 ## Credited, not rewarded
 
@@ -118,3 +130,13 @@ reporter was first to send, or that are not vulnerabilities.
 | 2026-12-25 | C-2026-14 | Andra | not yet disclosed | R-2026-36 |
 | 2026-12-25 | C-2026-15 | Andra | not yet disclosed | not a vulnerability: by design |
 | 2026-12-25 | C-2026-16 | Andra | not yet disclosed | not a vulnerability: hardening |
+| 2026-12-27 | C-2026-17 | Fan Zhu ([z121245017-ai](https://github.com/z121245017-ai)) | not yet disclosed | earlier report, 2026-12-16 |
+| 2026-12-27 | C-2026-18 | Fan Zhu ([z121245017-ai](https://github.com/z121245017-ai)) | not yet disclosed | internal review, 2026-12-22 |
+| 2026-12-29 | C-2026-19 | Andra | not yet disclosed | internal review, 2026-12-22 |
+| 2026-12-29 | C-2026-20 | Andra | not yet disclosed | not a vulnerability: hardening |
+| 2026-12-30 | C-2026-21 | Ibnu ([ibnu76](https://github.com/ibnu76)) | not yet disclosed | R-2026-47 |
+| 2026-12-31 | C-2026-22 | Vasto | not yet disclosed | earlier report, 2026-12-16 |
+| 2026-12-31 | C-2026-23 | Vasto | not yet disclosed | internal review, 2026-12-22 |
+| 2026-12-31 | C-2026-24 | Vasto | not yet disclosed | earlier report, 2026-12-17 |
+| 2026-12-31 | C-2026-25 | Vasto | not yet disclosed | internal review, 2026-12-22 |
+| 2027-01-01 | C-2027-01 | Vasto | not yet disclosed | R-2026-53 |
