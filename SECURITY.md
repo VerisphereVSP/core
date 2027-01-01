@@ -82,56 +82,51 @@ VSPToken is a UUPS proxy (`_authorizeUpgrade` gated by `authority.owner()`); Aut
 
 ## Rewards
 
-Verisphere pays security rewards in VSP from a small fixed quarterly budget
-plus a share of protocol fees, so the budget grows with use of the product.
-These terms apply to reports received from 17 December 2026 (UTC). Earlier
-reports are paid under the terms in force when they were received (see
-"Earlier reports" below).
+Verisphere pays security rewards in VSP from a fixed monthly budget plus a
+share of protocol fees, so the budget grows with use of the product. These
+terms apply to reports received from 1 January 2027 (UTC). Earlier reports
+are paid under the terms in force when they were received (see "Earlier
+reports" below).
 
 These terms may change. A change never applies to a report already received:
 a report is paid under the terms published on the day it arrived.
 
 **The pool**
 
-- Each calendar quarter the reward pool accrues **500 VSP** from the
+- Each calendar month the reward pool accrues **500 VSP** from the
   Verisphere treasury, **plus 25% of the relay fees collected on chain** in
-  that quarter, as shown by the `FeeCollected` events of the FeeCollector
+  that month, as shown by the `FeeCollected` events of the FeeCollector
   contract (`0x7bdD96Bd5125e4B105c2B05BF3a149E9AFc8AAaD` on Avalanche
-  C-Chain). Anyone can check the fee figure from those events.
-- The first quarter on these terms is the first quarter of 2027.
-- Total accrual is limited to **5,000 VSP per calendar year**.
-- Rewards paid in a calendar year are also limited to the amount of VSP worth
-  **US$1,000**, valued at each settlement at the price in the VSP/USDC pool
-  (`0x1495E4cEDa7C935f5271BAAfb554A4a00876c664` on Avalanche C-Chain) at that
-  settlement's block. Both limits count everything paid in the year,
-  including rewards for earlier reports.
-- Unspent balance carries forward, including across years, up to a ceiling of
-  **5,000 VSP**. At the ceiling, accrual pauses until a payout is made.
-- This pool is the only source of rewards. A reward is never owed beyond the
-  pool balance.
+  C-Chain). The fee share is limited to **500 VSP per month**. Anyone can
+  check the fee figure from those events.
+- The first month on these terms is January 2027.
+- Unspent balance carries forward, up to a ceiling of **5,000 VSP**. At the
+  ceiling, accrual pauses until a payout is made.
+- This pool is the only source of rewards for Low, Medium and High reports.
+  A reward is never owed beyond the pool balance.
 
 **Rewards and settlement**
 
 - We assign each valid report a severity and explain it to the reporter.
-  Low, Medium and High reports earn **100 VSP per point**: Low 1 point,
-  Medium 3, High 5. A report that falls between two tiers may be given the
-  points in between (2 or 4).
+  Low, Medium and High reports earn points: Low 1 point, Medium 3, High 5.
+  A report that falls between two tiers may be given the points in between
+  (2 or 4).
+- The pool is settled on the last day of each calendar month. A settlement
+  covers every report that became payable in that month (see
+  "Eligibility").
+- At a settlement every point is paid the same amount: the pool balance
+  divided by the number of points in the settlement, and **never more than
+  100 VSP per point**. What is not paid out stays in the pool for later
+  months.
+- The amount paid at a settlement is the whole reward: nothing is carried
+  to a later settlement.
 - A **Critical** report (loss of staked or escrowed funds, or unbacked
   minting, by an outside party) is rewarded case by case according to the
-  funds at risk, from **1,000 VSP up to the balance of the pool** at that
-  settlement.
-- The pool is settled once per calendar quarter (31 March, 30 June,
-  30 September, 31 December). A settlement covers every report that became
-  payable in that quarter (see "Eligibility").
-- The funds for a settlement are the pool balance plus an advance of **half
-  of the next quarter's fixed accrual (250 VSP)**, within the yearly limits.
-  The advance is deducted from the next quarter's accrual.
-- If the rewards in a settlement come to more than those funds, every reward
-  in it is **reduced in the same proportion**. The reduced amount is the
-  whole reward: nothing is carried to a later settlement.
+  funds at risk, with a minimum of **1,000 VSP**. It is paid from the
+  Verisphere treasury and is not limited by the month's pool.
 - Payment is in VSP on Avalanche C-Chain, to an address the reporter sends
   from the email account used for the report, within 14 days of settlement.
-- The first settlement on these terms is 31 March 2027.
+- The first settlement on these terms is 31 January 2027.
 
 **Eligibility**
 
@@ -144,13 +139,58 @@ a report is paid under the terms published on the day it arrived.
 - Not eligible: anything listed under "Known and accepted" or "Out of scope";
   issues in code that is switched off in production; reports without a way to
   reproduce; reports that broke the safe-harbour terms above.
-- A report becomes payable in the quarter its fix is deployed, or the quarter
-  in which 90 days have passed since confirmation if we have chosen not to
-  fix.
+- A report becomes payable in the month its fix is deployed, or the month in
+  which 90 days have passed since confirmation if we have chosen not to fix.
+  (Under the earlier terms below, read "quarter" for "month".)
 - Until a fix is deployed, the ledger shows a report by reference and
   severity only.
 
 **Earlier reports**
+
+Reports received from 17 to 31 December 2026 (UTC) keep the terms published
+on 17 December 2026, which are these:
+
+> **The pool**
+>
+> - Each calendar quarter the reward pool accrues **500 VSP** from the
+>   Verisphere treasury, **plus 25% of the relay fees collected on chain** in
+>   that quarter, as shown by the `FeeCollected` events of the FeeCollector
+>   contract (`0x7bdD96Bd5125e4B105c2B05BF3a149E9AFc8AAaD` on Avalanche
+>   C-Chain). Anyone can check the fee figure from those events.
+> - The first quarter on these terms is the first quarter of 2027.
+> - Total accrual is limited to **5,000 VSP per calendar year**.
+> - Rewards paid in a calendar year are also limited to the amount of VSP worth
+>   **US$1,000**, valued at each settlement at the price in the VSP/USDC pool
+>   (`0x1495E4cEDa7C935f5271BAAfb554A4a00876c664` on Avalanche C-Chain) at that
+>   settlement's block. Both limits count everything paid in the year,
+>   including rewards for earlier reports.
+> - Unspent balance carries forward, including across years, up to a ceiling of
+>   **5,000 VSP**. At the ceiling, accrual pauses until a payout is made.
+> - This pool is the only source of rewards. A reward is never owed beyond the
+>   pool balance.
+>
+> **Rewards and settlement**
+>
+> - We assign each valid report a severity and explain it to the reporter.
+>   Low, Medium and High reports earn **100 VSP per point**: Low 1 point,
+>   Medium 3, High 5. A report that falls between two tiers may be given the
+>   points in between (2 or 4).
+> - A **Critical** report (loss of staked or escrowed funds, or unbacked
+>   minting, by an outside party) is rewarded case by case according to the
+>   funds at risk, from **1,000 VSP up to the balance of the pool** at that
+>   settlement.
+> - The pool is settled once per calendar quarter (31 March, 30 June,
+>   30 September, 31 December). A settlement covers every report that became
+>   payable in that quarter (see "Eligibility").
+> - The funds for a settlement are the pool balance plus an advance of **half
+>   of the next quarter's fixed accrual (250 VSP)**, within the yearly limits.
+>   The advance is deducted from the next quarter's accrual.
+> - If the rewards in a settlement come to more than those funds, every reward
+>   in it is **reduced in the same proportion**. The reduced amount is the
+>   whole reward: nothing is carried to a later settlement.
+> - Payment is in VSP on Avalanche C-Chain, to an address the reporter sends
+>   from the email account used for the report, within 14 days of settlement.
+> - The first settlement on these terms is 31 March 2027.
 
 Reports received on or before 16 December 2026 (UTC) keep the terms published
 on 14 December 2026. For them a separate balance accrues 1,500 VSP per quarter
@@ -159,7 +199,8 @@ counted from 1 October 2026), until they are paid in full; their first
 settlement is 31 December 2026, and they are in the queue from that
 settlement whether or not their fix has shipped. They are paid before later
 reports and are not reduced by the yearly limits above. The 25% fee share
-above starts in the quarter after the last of them is paid.
+of the 17 December terms starts in the quarter after the last of them is
+paid.
 
 **Ledger**
 
